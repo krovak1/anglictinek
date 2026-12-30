@@ -1,0 +1,32 @@
+name: Angličtínek 1.0.0
+on:
+  push:
+    branches: [main]
+    paths: ['release/Anglictinek-1.0.0.apk']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Ověření podepsaného APK
+        working-directory: release
+        run: |
+          echo '3179f50e968ff6989f8eeb4bf42ea46d0aa55ff94c4ecdac952028afa5f8e6f9  Anglictinek-1.0.0.apk' | sha256sum -c -
+          cp Anglictinek-1.0.0.apk ../Anglictinek.apk
+          (cd .. && python3 verify.py)
+          zip -X Anglictinek-1.0.0-instalace.zip Anglictinek-1.0.0.apk
+          sha256sum *.apk *.zip > SHA256SUMS.txt
+      - name: Vydání na GitHubu
+        working-directory: release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh release create v1.0.0 --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --latest \
+            --title "Angličtínek 1.0.0" --notes-file notes.md \
+            Anglictinek-1.0.0.apk Anglictinek-1.0.0-instalace.zip SHA256SUMS.txt

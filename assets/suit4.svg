@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 230">
+<g stroke="#682e30" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<path fill="#ee6232" d="M75 199C27 228 -12 173 17 141Q26 130 34 146Q36 179 82 166Z"/>
+<path stroke="#95392d" stroke-width="13" fill="none" d="M10 166l20 -8m-8 38 16 -18"/>
+<path fill="#763333" d="M65 142Q49 168 65 199L53 208Q49 222 94 217L100 206H126L130 218Q178 221 168 204L155 197Q171 161 147 139Z"/>
+<ellipse cx="110" cy="177" rx="29" ry="27" fill="#ffb060" stroke="none"/>
+<path fill="#853732" d="M144 152Q183 156 185 128Q187 108 202 118Q222 140 189 169Q174 181 151 176M72 149Q54 149 45 172Q44 191 60 185L75 170"/>
+<path fill="#173458" d="M68 142Q115 158 154 139Q169 148 154 158Q110 179 66 157Z"/>
+<path fill="#48628a" d="M82 160Q80 193 58 196L52 179L43 176Q70 168 68 156Z"/>
+<path fill="#f3642b" d="M39 71Q9 2 45 12Q66 14 84 39H136Q166 5 186 14Q202 25 182 74Q205 104 190 118L199 122Q167 157 110 155Q51 158 20 122L29 117Q15 106 39 71Z"/>
+<path fill="#ffdfa1" stroke="none" d="M44 56L36 24Q52 25 67 43M154 43Q166 27 182 25L176 57M27 120Q32 92 56 85Q71 126 110 107Q152 126 165 85Q188 92 193 120Q158 153 110 153Q62 155 27 120"/>
+<path fill="#fff6dd" stroke="none" d="M50 86Q58 62 81 72L86 81ZM170 86Q162 62 139 72L134 81Z"/>
+<ellipse fill="#fff6dd" stroke="none" cx="110" cy="124" rx="39" ry="23"/>
+<g fill="#382537" stroke="none"><ellipse cx="76" cy="99" rx="9" ry="13"/><ellipse cx="144" cy="99" rx="9" ry="13"/><path d="M100 113Q110 107 120 113Q121 121 110 122Q99 121 100 113"/></g>
+<g fill="white" stroke="none"><circle cx="73" cy="94" r="3.6"/><circle cx="141" cy="94" r="3.6"/></g>
+<path d="M98 126Q110 130 122 126Q112 148 98 126" fill="#ed6453" stroke-width="3"/>
+<path d="M49 113h10m102 0h10" stroke="#ff976f" stroke-width="8"/>
+<path d="M33 59Q109 22 187 59" stroke-width="14" fill="none"/>
+<g fill="#48628a"><circle cx="78" cy="42" r="32"/><circle cx="142" cy="42" r="32"/></g>
+<g fill="#185573" stroke-width="3"><circle cx="78" cy="42" r="23"/><circle cx="142" cy="42" r="23"/></g>
+<path d="M63 42l14 -15M74 50l11 -12M127 42l14 -15M138 50l11 -12" stroke="#80e2ef" stroke-width="6"/>
+</g></svg>
